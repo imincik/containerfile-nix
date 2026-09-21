@@ -62,6 +62,7 @@ pkgs.vmTools.runInLinuxVM (
       util-linux
     ];
 
+    __noChroot = false;
   } ''
     if [ "${toString vmDiskSize}" != "0" ]; then
       echo "Mounting disk image to /var/lib ..."
